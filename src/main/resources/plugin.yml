@@ -1,0 +1,16 @@
+name: AdminChat
+main: com.adminchat.AdminChat
+version: '1.0'
+description: Административный чат для персонала сервера
+author: AdminChat
+folia-supported: true
+
+commands:
+  ch:
+    description: Управление админ чатом
+    usage: /ch a [текст]
+
+permissions:
+  adminchat.use:
+    description: Полный доступ к админ чату (вход/выход, отправка и просмотр сообщений)
+    default: op
